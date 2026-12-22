@@ -1,7 +1,5 @@
-# Makamon
-Jogo do Miguel
-
 # Makamon — Banco de Dados em Grafos (Neo4j)
+Jogo do Miguel
 
 Projeto criado para catalogar os desenhos e ideias do jogo **Makamon** (inventado pelo meu filho de 10 anos) e, ao mesmo tempo, praticar **modelagem em grafos** e **Cypher** usando **Neo4j Aura**.
 
